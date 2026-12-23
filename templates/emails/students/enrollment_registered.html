@@ -1,0 +1,9 @@
+{% extends "emails/base.html" %}
+{% block title %}Inscription enregistrée{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Votre inscription est enregistrée</h1>
+<p style="margin:0 0 16px;">Bonjour {{ user.first_name }},</p>
+<p style="margin:0;">Votre inscription à <strong>{{ session.course.title }}</strong> ({{ session.label }}, début le {{ session.start_date|date:"j F Y" }}) est enregistrée. L'équipe vous contactera pour la confirmer.</p>
+{% include "emails/_button.html" with label="Ouvrir mon espace" %}
+{% include "emails/_contact.html" %}
+{% endblock %}

@@ -1,0 +1,9 @@
+# Outils de développement et de test
+-r base.txt
+pytest==9.2.0
+pytest-django==4.14.0
+# factory-boy ne déclare pas encore Django 5.2 dans ses métadonnées (il n'en dépend pas) : à valider à l'étape des tests
+factory-boy==3.3.3
+ruff==0.17.7
+# Lecture du texte des PDF produits (tests des reçus et attestations) — vérifié sur PyPI le 2026-12-17
+pypdf==7.4.0

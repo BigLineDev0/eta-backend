@@ -1,0 +1,14 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Un compte {{ role }} vient d'être créé pour vous sur la plateforme ELITE TECH ACADEMY.{% if session %}
+Votre inscription à « {{ session.course.title }} » ({{ session.label }}, début le {{ session.start_date|date:"j F Y" }}) est enregistrée. L'équipe vous contactera pour la confirmer.{% endif %}
+
+Pour valider votre adresse et activer ce compte, choisissez votre mot de passe en ouvrant ce lien (valable {{ validity }}, une seule fois) :
+{{ link }}
+
+Votre identifiant de connexion : {{ user.email }}
+
+Si vous n'attendiez pas ce message, ignorez-le : le compte restera inactif.
+
+ELITE TECH ACADEMY
+{% endautoescape %}

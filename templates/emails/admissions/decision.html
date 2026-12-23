@@ -1,0 +1,17 @@
+{% extends "emails/base.html" %}
+{% block title %}Votre demande {{ lead.reference }}{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">{% if decision == "accepted" %}Votre demande est acceptée{% elif decision == "waiting" %}Votre demande est en liste d'attente{% else %}Réponse à votre demande{% endif %}</h1>
+<p style="margin:0 0 16px;">Bonjour {{ lead.first_name }},</p>
+{% if decision == "accepted" %}
+<p style="margin:0 0 16px;">Bonne nouvelle : votre demande <strong>{{ lead.reference }}</strong> pour « {{ lead.course.title }} » est acceptée.</p>
+<p style="margin:0;">L'équipe vous contacte pour finaliser votre inscription. Votre place n'est réservée qu'une fois l'inscription confirmée par l'académie.</p>
+{% elif decision == "waiting" %}
+<p style="margin:0 0 16px;">Votre demande <strong>{{ lead.reference }}</strong> pour « {{ lead.course.title }} » est placée en liste d'attente.</p>
+<p style="margin:0;">Nous vous recontacterons dès qu'une place se libère ou qu'une nouvelle session ouvre.</p>
+{% else %}
+<p style="margin:0 0 16px;">Nous avons étudié votre demande <strong>{{ lead.reference }}</strong> pour « {{ lead.course.title }} ». Nous ne pouvons pas y donner suite pour le moment.</p>
+<p style="margin:0;">L'équipe reste disponible pour vous orienter vers une autre formation ou une prochaine session.</p>
+{% endif %}
+{% include "emails/_contact.html" %}
+{% endblock %}

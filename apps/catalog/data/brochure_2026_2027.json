@@ -1,0 +1,887 @@
+{
+  "source": "Brochure des formations ELITE TECH ACADEMY, année académique 2026-2027",
+  "delivery_modes": [
+    "presentiel",
+    "en-ligne",
+    "hybride"
+  ],
+  "filieres": [
+    {
+      "code": "WEB",
+      "slug": "developpement-web-genie-logiciel",
+      "label": "Développement Web et Génie logiciel",
+      "icon": "code",
+      "intro": "Le développement logiciel est au cœur de la transformation numérique des entreprises, des administrations et des organisations de la société civile en Afrique de l’Ouest. Sites institutionnels, plateformes de services, applications de gestion, outils métiers : la demande en développeurs capables de concevoir, réaliser et maintenir des applications fiables reste soutenue.",
+      "objective": "Rendre l’apprenant capable de concevoir, développer, tester et déployer des applications web de qualité professionnelle, seul ou au sein d’une équipe.",
+      "audience": [
+        "Débutants motivés souhaitant devenir développeurs",
+        "Élèves, étudiants et jeunes diplômés des filières scientifiques ou techniques",
+        "Personnes en reconversion professionnelle",
+        "Développeurs souhaitant structurer ou mettre à jour leurs pratiques"
+      ],
+      "admission": [
+        "Aucun diplôme exigé pour les parcours d’initiation ; niveau de fin de secondaire recommandé pour les parcours professionnels",
+        "Aisance de base avec l’ordinateur et la navigation web",
+        "Ordinateur personnel recommandé (configuration minimale à préciser par l’académie)"
+      ],
+      "outcomes": [
+        "Développeur frontend junior",
+        "Développeur backend junior (Python / Django)",
+        "Développeur fullstack junior",
+        "Intégrateur web",
+        "Développeur d’applications métiers en entreprise ou en ESN"
+      ],
+      "paths": [
+        {
+          "title": "Devenir développeur web",
+          "steps": [
+            "Initiation à la programmation",
+            "Développement Frontend",
+            "Développement Backend (ou parcours Fullstack en continu)"
+          ]
+        },
+        {
+          "title": "Se spécialiser backend",
+          "steps": [
+            "Gestion des bases de données",
+            "Développement d’API REST",
+            "Déploiement d’applications"
+          ]
+        },
+        {
+          "title": "Évoluer vers la conception",
+          "steps": [
+            "Développement Fullstack",
+            "Conception et architecture logicielle"
+          ]
+        }
+      ],
+      "tools": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Angular (découverte)",
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "SQL",
+        "PostgreSQL",
+        "Git",
+        "GitHub",
+        "Docker",
+        "VS Code"
+      ],
+      "note": "",
+      "courses": [
+        {
+          "code": "ETA-WEB-I01",
+          "title": "Initiation à la programmation",
+          "summary": "Comprendre la logique de programmation et écrire des programmes simples, corrects et lisibles.",
+          "format": "initiation",
+          "level": "beginner",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-WEB-P02",
+          "title": "Développement Frontend",
+          "summary": "Réaliser des interfaces web modernes, responsives, accessibles et connectées à des API.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "4 mois",
+          "hours": 144
+        },
+        {
+          "code": "ETA-WEB-S03",
+          "title": "Développement Backend",
+          "summary": "Concevoir et développer la partie serveur d’une application web sécurisée, testée et documentée.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "5 mois",
+          "hours": 180
+        },
+        {
+          "code": "ETA-WEB-A04",
+          "title": "Développement Fullstack",
+          "summary": "Former un développeur web capable de concevoir, réaliser et déployer une application complète en équipe.",
+          "format": "advanced",
+          "level": "beginner_advanced",
+          "duration_label": "9 mois",
+          "hours": 324
+        },
+        {
+          "code": "ETA-WEB-S05",
+          "title": "Conception et architecture logicielle",
+          "summary": "Concevoir des applications maintenables en appliquant les principes de modélisation et d’architecture logicielle.",
+          "format": "specialized",
+          "level": "advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-WEB-P06",
+          "title": "Développement d’API REST",
+          "summary": "Concevoir et livrer une API REST sécurisée, documentée et testée.",
+          "format": "professional",
+          "level": "intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-WEB-P07",
+          "title": "Gestion des bases de données",
+          "summary": "Concevoir, interroger et administrer une base de données relationnelle.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-WEB-M08",
+          "title": "Git et travail collaboratif",
+          "summary": "Utiliser Git et GitHub pour versionner et collaborer efficacement.",
+          "format": "module",
+          "level": "beginner",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-WEB-M09",
+          "title": "Déploiement d’applications",
+          "summary": "Mettre en production une application web de manière fiable, reproductible et sécurisée.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        }
+      ]
+    },
+    {
+      "code": "DSN",
+      "slug": "infographie-design-numerique",
+      "label": "Infographie et Design numérique",
+      "icon": "pen",
+      "intro": "Entreprises, institutions, associations et entrepreneurs ont besoin d’une communication visuelle claire et professionnelle, sur papier comme sur écran. Les métiers du design numérique se situent au croisement de la créativité, de la méthode et de la technologie.",
+      "objective": "Former des créatifs capables de concevoir des supports visuels et des interfaces efficaces, cohérents et adaptés à leurs utilisateurs.",
+      "audience": [
+        "Personnes attirées par la création visuelle, débutantes ou autodidactes",
+        "Étudiants en communication, marketing ou arts",
+        "Entrepreneurs souhaitant produire leurs propres supports",
+        "Professionnels de la communication souhaitant se perfectionner"
+      ],
+      "admission": [
+        "Aucun diplôme exigé pour l’initiation ; niveau de fin de secondaire recommandé pour les parcours professionnels",
+        "Aisance de base avec l’ordinateur",
+        "Ordinateur capable de faire fonctionner les logiciels de création (configuration à préciser)"
+      ],
+      "outcomes": [
+        "Infographiste",
+        "Graphiste PAO",
+        "Designer d’identité visuelle",
+        "UI/UX designer junior",
+        "Motion designer junior"
+      ],
+      "paths": [
+        {
+          "title": "Devenir infographiste",
+          "steps": [
+            "Initiation au design graphique",
+            "Infographie professionnelle",
+            "Création d’identité visuelle"
+          ]
+        },
+        {
+          "title": "Devenir designer d’interfaces",
+          "steps": [
+            "Initiation au design graphique",
+            "UI/UX Design (ou Conception d’interfaces web et mobiles)"
+          ]
+        },
+        {
+          "title": "Communiquer sur les réseaux",
+          "steps": [
+            "Création de contenus numériques",
+            "Motion Design"
+          ]
+        }
+      ],
+      "tools": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Figma",
+        "Canva",
+        "Logiciel de motion design (par exemple Adobe After Effects)",
+        "Logiciel de montage vidéo"
+      ],
+      "note": "",
+      "courses": [
+        {
+          "code": "ETA-DSN-I01",
+          "title": "Initiation au design graphique",
+          "summary": "Comprendre les principes fondamentaux du design graphique et réaliser des visuels simples et soignés.",
+          "format": "initiation",
+          "level": "beginner",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-DSN-P02",
+          "title": "Infographie professionnelle",
+          "summary": "Concevoir et livrer des supports de communication print et numériques de qualité professionnelle.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "4 mois",
+          "hours": 144
+        },
+        {
+          "code": "ETA-DSN-S03",
+          "title": "Création d’identité visuelle",
+          "summary": "Concevoir une identité visuelle complète et la formaliser dans une charte graphique.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-DSN-S04",
+          "title": "UI/UX Design",
+          "summary": "Concevoir des interfaces numériques centrées sur les besoins réels des utilisateurs, de la recherche au prototype testé.",
+          "format": "specialized",
+          "level": "beginner_intermediate",
+          "duration_label": "5 mois",
+          "hours": 180
+        },
+        {
+          "code": "ETA-DSN-P05",
+          "title": "Conception d’interfaces web et mobiles",
+          "summary": "Concevoir des interfaces web et mobiles cohérentes, accessibles et directement exploitables par une équipe de développement.",
+          "format": "professional",
+          "level": "intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-DSN-S06",
+          "title": "Motion Design",
+          "summary": "Concevoir et réaliser des animations graphiques professionnelles adaptées à leur support de diffusion.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-DSN-P07",
+          "title": "Création de contenus numériques",
+          "summary": "Planifier et produire des contenus numériques attractifs, cohérents et adaptés à chaque plateforme.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        }
+      ]
+    },
+    {
+      "code": "INF",
+      "slug": "informatique-outils-numeriques",
+      "label": "Informatique et Outils numériques",
+      "icon": "monitor",
+      "intro": "La maîtrise des outils numériques est devenue une compétence de base pour étudier, travailler et entreprendre. Elle conditionne l’accès à de nombreux emplois administratifs et l’efficacité de chacun au quotidien.",
+      "objective": "Rendre chaque apprenant autonome, efficace et responsable dans l’usage des outils numériques personnels et professionnels.",
+      "audience": [
+        "Débutants complets en informatique",
+        "Élèves et étudiants",
+        "Personnel administratif, assistants, secrétaires et gestionnaires",
+        "Commerçants, entrepreneurs et porteurs de projets",
+        "Demandeurs d’emploi souhaitant renforcer leur employabilité"
+      ],
+      "admission": [
+        "Aucun prérequis pour l’initiation à l’informatique",
+        "Savoir lire et écrire le français",
+        "Les modules bureautiques supposent l’autonomie de base sur un ordinateur"
+      ],
+      "outcomes": [
+        "Assistant administratif",
+        "Secrétaire bureautique",
+        "Agent de saisie et de traitement de données",
+        "Assistant de gestion",
+        "Renforcement de l’employabilité dans tous les secteurs"
+      ],
+      "paths": [
+        {
+          "title": "Débuter en informatique",
+          "steps": [
+            "Initiation à l’informatique",
+            "Internet et outils collaboratifs",
+            "Microsoft Word"
+          ]
+        },
+        {
+          "title": "Devenir assistant administratif",
+          "steps": [
+            "Bureautique professionnelle (ou Word + Excel + PowerPoint)",
+            "Utilisation professionnelle des outils d’IA"
+          ]
+        },
+        {
+          "title": "Travailler en ligne",
+          "steps": [
+            "Google Workspace",
+            "Internet et outils collaboratifs"
+          ]
+        }
+      ],
+      "tools": [
+        "Windows",
+        "Linux (Ubuntu)",
+        "Microsoft Word, Excel et PowerPoint",
+        "Google Workspace (Docs, Sheets, Slides, Drive, Meet)",
+        "Messagerie électronique",
+        "Outils de visioconférence",
+        "Assistants d’IA"
+      ],
+      "note": "",
+      "courses": [
+        {
+          "code": "ETA-INF-I01",
+          "title": "Initiation à l’informatique",
+          "summary": "Utiliser un ordinateur de façon autonome pour les tâches numériques du quotidien.",
+          "format": "initiation",
+          "level": "beginner_complete",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        },
+        {
+          "code": "ETA-INF-M02",
+          "title": "Environnement Windows et Linux",
+          "summary": "Configurer, utiliser et entretenir un poste de travail sous Windows et Linux.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-INF-P03",
+          "title": "Bureautique professionnelle",
+          "summary": "Maîtriser les outils bureautiques pour produire des documents professionnels et gérer l’information d’un service.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-INF-M04",
+          "title": "Microsoft Word",
+          "summary": "Produire des documents professionnels bien structurés et rapidement mis en forme.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-INF-M05",
+          "title": "Microsoft Excel",
+          "summary": "Organiser, calculer et analyser des données avec Excel.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        },
+        {
+          "code": "ETA-INF-M06",
+          "title": "Microsoft PowerPoint",
+          "summary": "Concevoir et présenter des diaporamas clairs, sobres et convaincants.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-INF-M07",
+          "title": "Internet et outils collaboratifs",
+          "summary": "Utiliser Internet et les outils collaboratifs de façon efficace, professionnelle et sécurisée.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-INF-M08",
+          "title": "Google Workspace",
+          "summary": "Utiliser Google Workspace pour produire et collaborer efficacement en ligne.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-INF-M09",
+          "title": "Utilisation professionnelle des outils d’IA",
+          "summary": "Utiliser les outils d’IA générative pour gagner en efficacité tout en garantissant la qualité, la confidentialité et l’éthique.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        }
+      ]
+    },
+    {
+      "code": "IAD",
+      "slug": "intelligence-artificielle-data",
+      "label": "Intelligence artificielle et Data",
+      "icon": "chart",
+      "intro": "Les données et l’intelligence artificielle offrent aux organisations de nouveaux moyens de comprendre leur activité, d’améliorer leurs services et d’automatiser certaines tâches. Leur usage exige toutefois des compétences solides : programmer, traiter des données, interpréter des résultats et maîtriser les risques.",
+      "objective": "Former des profils capables d’exploiter les données et de concevoir des solutions d’IA utiles, fiables et responsables.",
+      "audience": [
+        "Étudiants et diplômés des filières scientifiques, économiques ou informatiques",
+        "Développeurs souhaitant intégrer l’IA dans leurs applications",
+        "Analystes, gestionnaires et professionnels manipulant des données",
+        "Entrepreneurs porteurs de projets fondés sur les données ou l’IA"
+      ],
+      "admission": [
+        "Programmation Python et Visualisation des données : niveau de fin de secondaire, aisance avec l’ordinateur",
+        "Machine Learning : maîtrise de Python et bases de statistiques",
+        "Parcours IA appliquée (API, RAG, agents, applications) : expérience de développement en Python"
+      ],
+      "outcomes": [
+        "Analyste de données junior",
+        "Développeur Python / data junior",
+        "Développeur d’applications d’IA junior",
+        "Chargé de reporting et de tableaux de bord",
+        "Assistant en science des données (avec poursuite d’études ou expérience)"
+      ],
+      "paths": [
+        {
+          "title": "Devenir analyste de données",
+          "steps": [
+            "Programmation Python",
+            "Analyse et traitement des données",
+            "Visualisation des données"
+          ]
+        },
+        {
+          "title": "Découvrir l’apprentissage automatique",
+          "steps": [
+            "Analyse et traitement des données",
+            "Introduction au Machine Learning"
+          ]
+        },
+        {
+          "title": "Développer avec l’IA",
+          "steps": [
+            "Intégration des API d’intelligence artificielle",
+            "RAG et assistants documentaires",
+            "Agents IA et automatisation (ou Création d’applications intelligentes en continu)"
+          ]
+        }
+      ],
+      "tools": [
+        "Python",
+        "Jupyter",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Power BI",
+        "Scikit-learn",
+        "SQL",
+        "API de modèles de langage",
+        "Bases de données vectorielles",
+        "Cadres de développement d’agents IA"
+      ],
+      "note": "",
+      "courses": [
+        {
+          "code": "ETA-IAD-P01",
+          "title": "Programmation Python",
+          "summary": "Programmer en Python de façon structurée pour traiter des données et automatiser des tâches.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-IAD-S02",
+          "title": "Analyse et traitement des données",
+          "summary": "Collecter, nettoyer, transformer et analyser des données pour produire des constats fiables.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-IAD-P03",
+          "title": "Visualisation des données",
+          "summary": "Concevoir des visualisations et tableaux de bord clairs qui facilitent la décision.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-IAD-S04",
+          "title": "Introduction au Machine Learning",
+          "summary": "Comprendre et appliquer la démarche de l’apprentissage automatique pour construire et évaluer des modèles simples.",
+          "format": "specialized",
+          "level": "intermediate_advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-IAD-M05",
+          "title": "Intelligence artificielle générative",
+          "summary": "Comprendre le fonctionnement de l’IA générative et l’utiliser de façon avancée, critique et responsable.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-IAD-M06",
+          "title": "Intégration des API d’intelligence artificielle",
+          "summary": "Intégrer des modèles d’IA dans une application de façon fiable, sécurisée et maîtrisée.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-IAD-S07",
+          "title": "Création d’applications intelligentes",
+          "summary": "Concevoir, développer, évaluer et déployer une application intégrant l’intelligence artificielle de manière fiable.",
+          "format": "specialized",
+          "level": "intermediate_advanced",
+          "duration_label": "5 mois",
+          "hours": 180
+        },
+        {
+          "code": "ETA-IAD-P08",
+          "title": "RAG et assistants documentaires",
+          "summary": "Concevoir un assistant documentaire fiable qui répond à partir de sources identifiées.",
+          "format": "professional",
+          "level": "advanced",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-IAD-S09",
+          "title": "Agents IA et automatisation",
+          "summary": "Concevoir des agents IA et des automatisations efficaces, encadrés et supervisés par l’humain.",
+          "format": "specialized",
+          "level": "advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        }
+      ]
+    },
+    {
+      "code": "MOB",
+      "slug": "developpement-mobile",
+      "label": "Développement mobile",
+      "icon": "smartphone",
+      "intro": "En Afrique de l’Ouest, le téléphone mobile est souvent le premier, voire le seul, accès au numérique. Paiement, santé, éducation, agriculture, commerce : les applications mobiles sont devenues un levier majeur de services pour les populations et les entreprises.",
+      "objective": "Former des développeurs capables de concevoir, développer, tester et publier des applications mobiles fiables et adaptées aux usages locaux.",
+      "audience": [
+        "Apprenants ayant des bases en programmation",
+        "Développeurs web souhaitant se tourner vers le mobile",
+        "Étudiants en informatique",
+        "Entrepreneurs porteurs d’un projet d’application"
+      ],
+      "admission": [
+        "Fondamentaux du développement mobile et Programmation Dart : bases de logique et aisance avec l’ordinateur",
+        "Flutter et React Native : bases de programmation ; JavaScript requis pour React Native",
+        "Ordinateur capable de faire fonctionner un émulateur Android (configuration à préciser) et smartphone Android recommandé"
+      ],
+      "outcomes": [
+        "Développeur mobile junior Flutter",
+        "Développeur mobile junior React Native",
+        "Développeur d’applications multiplateformes",
+        "Développeur indépendant d’applications"
+      ],
+      "paths": [
+        {
+          "title": "Devenir développeur Flutter",
+          "steps": [
+            "Fondamentaux du développement mobile",
+            "Programmation Dart",
+            "Développement avec Flutter"
+          ]
+        },
+        {
+          "title": "Passer du web au mobile",
+          "steps": [
+            "Développement Frontend (filière 1)",
+            "Développement avec React Native"
+          ]
+        },
+        {
+          "title": "Renforcer une compétence ciblée",
+          "steps": [
+            "Consommation d’API REST",
+            "Firebase",
+            "Stockage local",
+            "Tests et publication d’applications Android"
+          ]
+        }
+      ],
+      "tools": [
+        "Dart",
+        "Flutter",
+        "JavaScript",
+        "TypeScript",
+        "React Native",
+        "Expo",
+        "Android Studio",
+        "Firebase",
+        "SQLite",
+        "Git",
+        "Google Play Console"
+      ],
+      "note": "",
+      "courses": [
+        {
+          "code": "ETA-MOB-I01",
+          "title": "Fondamentaux du développement mobile",
+          "summary": "Comprendre l’écosystème mobile et réaliser une première application simple.",
+          "format": "initiation",
+          "level": "beginner",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-MOB-M02",
+          "title": "Programmation Dart",
+          "summary": "Programmer en Dart de façon structurée, en vue du développement Flutter.",
+          "format": "module",
+          "level": "beginner_intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-MOB-S03",
+          "title": "Développement avec Flutter",
+          "summary": "Développer et publier des applications mobiles multiplateformes complètes avec Flutter.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "5 mois",
+          "hours": 180
+        },
+        {
+          "code": "ETA-MOB-S04",
+          "title": "Développement avec React Native",
+          "summary": "Développer et publier des applications mobiles avec React Native en s’appuyant sur ses compétences JavaScript.",
+          "format": "specialized",
+          "level": "intermediate",
+          "duration_label": "4 mois",
+          "hours": 144
+        },
+        {
+          "code": "ETA-MOB-M05",
+          "title": "Création d’interfaces mobiles",
+          "summary": "Développer des interfaces mobiles fidèles aux maquettes, adaptatives et accessibles.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-MOB-M06",
+          "title": "Consommation d’API REST en mobile",
+          "summary": "Connecter une application mobile à une API REST de façon fiable et économe en données.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        },
+        {
+          "code": "ETA-MOB-M07",
+          "title": "Firebase pour applications mobiles",
+          "summary": "Intégrer les services Firebase de façon sécurisée dans une application mobile.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        },
+        {
+          "code": "ETA-MOB-M08",
+          "title": "Stockage local et mode hors connexion",
+          "summary": "Concevoir des applications mobiles utilisables hors connexion grâce au stockage local.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "1 mois",
+          "hours": 24
+        },
+        {
+          "code": "ETA-MOB-M09",
+          "title": "Tests et publication d’applications Android",
+          "summary": "Tester une application mobile et la publier sur le Google Play Store dans le respect des règles.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "1,5 mois",
+          "hours": 36
+        }
+      ]
+    },
+    {
+      "code": "RCS",
+      "slug": "reseaux-cybersecurite-cloud",
+      "label": "Réseaux, Cybersécurité et Cloud",
+      "icon": "shield",
+      "intro": "Les organisations dépendent de réseaux et de systèmes disponibles, sécurisés et bien administrés. La généralisation des services en ligne, du cloud et des paiements numériques renforce le besoin de techniciens et d’administrateurs capables de les mettre en place, de les maintenir et de les protéger.",
+      "objective": "Former des techniciens et administrateurs capables de concevoir, exploiter, sécuriser et superviser des infrastructures informatiques.",
+      "audience": [
+        "Apprenants attirés par les infrastructures et la sécurité",
+        "Techniciens de maintenance souhaitant évoluer",
+        "Étudiants en informatique, réseaux et télécommunications",
+        "Administrateurs souhaitant se former au cloud et au DevOps"
+      ],
+      "admission": [
+        "Fondamentaux des réseaux : aisance avec l’ordinateur, niveau de fin de secondaire recommandé",
+        "Parcours intermédiaires : bases des réseaux et de Linux",
+        "Parcours spécialisés (sécurisation, cloud, DevOps) : administration Linux et réseaux maîtrisées"
+      ],
+      "outcomes": [
+        "Technicien réseaux et systèmes",
+        "Technicien support et maintenance",
+        "Administrateur systèmes Linux junior",
+        "Analyste en sécurité opérationnelle junior",
+        "Technicien cloud / DevOps junior"
+      ],
+      "paths": [
+        {
+          "title": "Devenir technicien réseaux et systèmes",
+          "steps": [
+            "Fondamentaux des réseaux",
+            "Architecture réseau et adressage IP",
+            "Administration Linux",
+            "Maintenance et administration système"
+          ]
+        },
+        {
+          "title": "S’orienter vers la cybersécurité",
+          "steps": [
+            "Fondamentaux de la cybersécurité",
+            "Sécurisation des systèmes et réseaux"
+          ]
+        },
+        {
+          "title": "S’orienter vers le cloud et le DevOps",
+          "steps": [
+            "Virtualisation",
+            "Cloud Computing",
+            "Docker et DevOps",
+            "Déploiement et supervision d’infrastructures"
+          ]
+        }
+      ],
+      "tools": [
+        "Cisco Packet Tracer",
+        "GNS3",
+        "Wireshark",
+        "Linux (Ubuntu Server, Debian)",
+        "pfSense",
+        "Outils de virtualisation",
+        "Docker",
+        "Git",
+        "GitHub Actions",
+        "Ansible",
+        "Plateformes cloud publiques",
+        "Prometheus",
+        "Grafana"
+      ],
+      "note": "Les travaux pratiques de cybersécurité se déroulent exclusivement dans des laboratoires isolés et autorisés, après signature d’une charte éthique.",
+      "courses": [
+        {
+          "code": "ETA-RCS-I01",
+          "title": "Fondamentaux des réseaux informatiques",
+          "summary": "Comprendre le fonctionnement d’un réseau et réaliser un petit réseau local fonctionnel.",
+          "format": "initiation",
+          "level": "beginner",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-RCS-P02",
+          "title": "Architecture réseau et adressage IP",
+          "summary": "Concevoir et configurer le réseau d’une organisation de taille petite ou moyenne.",
+          "format": "professional",
+          "level": "intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-RCS-P03",
+          "title": "Administration Linux",
+          "summary": "Administrer des serveurs Linux de manière fiable, sécurisée et automatisée.",
+          "format": "professional",
+          "level": "intermediate",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-RCS-P04",
+          "title": "Maintenance et administration système",
+          "summary": "Assurer la maintenance, le support et l’administration courante d’un parc informatique.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-RCS-P05",
+          "title": "Fondamentaux de la cybersécurité",
+          "summary": "Comprendre les menaces et appliquer les principes fondamentaux de la sécurité des systèmes d’information.",
+          "format": "professional",
+          "level": "beginner_intermediate",
+          "duration_label": "3 mois",
+          "hours": 72
+        },
+        {
+          "code": "ETA-RCS-S06",
+          "title": "Sécurisation des systèmes et réseaux",
+          "summary": "Sécuriser une infrastructure et organiser sa surveillance et la réponse aux incidents.",
+          "format": "specialized",
+          "level": "advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-RCS-S07",
+          "title": "Cloud Computing",
+          "summary": "Concevoir et exploiter une infrastructure cloud sécurisée et maîtrisée en coûts.",
+          "format": "specialized",
+          "level": "intermediate_advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-RCS-M08",
+          "title": "Virtualisation",
+          "summary": "Mettre en place et exploiter une infrastructure virtualisée.",
+          "format": "module",
+          "level": "intermediate",
+          "duration_label": "2 mois",
+          "hours": 48
+        },
+        {
+          "code": "ETA-RCS-S09",
+          "title": "Docker et DevOps",
+          "summary": "Automatiser la construction, le test, le déploiement et l’exploitation des applications selon la démarche DevOps.",
+          "format": "specialized",
+          "level": "intermediate_advanced",
+          "duration_label": "4 mois",
+          "hours": 96
+        },
+        {
+          "code": "ETA-RCS-A10",
+          "title": "Déploiement et supervision d’infrastructures",
+          "summary": "Déployer, automatiser et superviser une infrastructure complète, sécurisée et documentée.",
+          "format": "advanced",
+          "level": "advanced",
+          "duration_label": "6 mois",
+          "hours": 216
+        }
+      ]
+    }
+  ]
+}

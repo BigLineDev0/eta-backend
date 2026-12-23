@@ -1,0 +1,11 @@
+{% extends "emails/base.html" %}
+{% block title %}Activez votre compte{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Activez votre compte</h1>
+<p style="margin:0 0 16px;">Bonjour {{ user.first_name }},</p>
+<p style="margin:0;">Un compte {{ role }} vient d'être créé pour vous sur la plateforme ELITE TECH ACADEMY. Choisissez votre mot de passe pour valider votre adresse et activer ce compte.</p>
+{% if session %}<p style="margin:16px 0 0;">Votre inscription à <strong>{{ session.course.title }}</strong> ({{ session.label }}, début le {{ session.start_date|date:"j F Y" }}) est enregistrée. L'équipe vous contactera pour la confirmer.</p>{% endif %}
+{% include "emails/_button.html" with label="Activer mon compte" %}
+<p style="margin:0 0 16px;">Votre identifiant de connexion : <strong>{{ user.email }}</strong></p>
+<p style="margin:0;color:#4b5563;font-size:13px;line-height:20px;">Ce lien est personnel, valable {{ validity }} et ne sert qu'une fois. Si vous n'attendiez pas ce message, ignorez-le : le compte restera inactif.</p>
+{% endblock %}

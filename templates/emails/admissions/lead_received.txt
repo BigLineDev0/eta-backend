@@ -1,0 +1,14 @@
+{% autoescape off %}Bonjour {{ lead.first_name }},
+
+Nous avons bien reçu votre préinscription à ELITE TECH ACADEMY.
+
+Numéro de votre demande : {{ lead.reference }}
+Formation demandée : {{ lead.course.title }}{% if lead.preferred_session %}
+Session souhaitée : {{ lead.preferred_session.label }}, à partir du {{ lead.preferred_session.start_date|date:"j F Y" }}{% endif %}
+
+Cette préinscription n'est pas encore une admission. L'équipe des admissions étudie votre demande et vous recontacte par téléphone ou par e-mail pour la suite.
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

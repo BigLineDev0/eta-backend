@@ -1,0 +1,4 @@
+# Production (PostgreSQL + serveur WSGI) — non installé en local
+-r base.txt
+gunicorn==27.0.1
+psycopg[binary]==3.3.10

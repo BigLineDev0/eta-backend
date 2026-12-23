@@ -1,0 +1,17 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Votre document « {{ certificate.document_label }} » pour la formation « {{ certificate.course_title }} » est joint à ce message (PDF).
+
+Numéro : {{ certificate.number }}
+Code de vérification : {{ certificate.verification_code }}
+
+Toute personne peut vérifier son authenticité avec ce code sur le site de l'académie :
+{{ verify_link }}
+
+Le document reste aussi téléchargeable depuis votre espace :
+{{ link }}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

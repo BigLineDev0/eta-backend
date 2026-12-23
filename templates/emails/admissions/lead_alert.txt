@@ -1,0 +1,9 @@
+{% autoescape off %}Nouvelle préinscription reçue sur le site.
+
+Demande : {{ lead.reference }}
+Candidat : {{ lead.first_name }} {{ lead.last_name }}
+Formation : {{ lead.course.title }}
+
+Ouvrir la demande dans la plateforme :
+{{ link }}
+{% endautoescape %}

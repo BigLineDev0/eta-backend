@@ -1,0 +1,13 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+{{ title }}
+{% if body %}
+{{ body }}
+{% endif %}
+{% if link %}Voir dans la plateforme :
+{{ link }}
+{% endif %}
+Vous recevez ce message parce que l'académie envoie aussi ce type de notification par e-mail. Il reste consultable dans vos notifications.
+
+ELITE TECH ACADEMY
+{% endautoescape %}

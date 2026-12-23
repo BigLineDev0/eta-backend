@@ -1,0 +1,14 @@
+{% extends "emails/base.html" %}
+{% block title %}Votre attestation{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Votre attestation est délivrée</h1>
+<p style="margin:0 0 16px;">Bonjour {{ user.first_name }},</p>
+<p style="margin:0 0 16px;">Votre document « {{ certificate.document_label }} » pour la formation <strong>{{ certificate.course_title }}</strong> est joint à ce message (PDF).</p>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;font-size:15px;line-height:24px;">
+  <tr><td style="padding:0 16px 0 0;color:#4b5563;">Numéro</td><td><strong>{{ certificate.number }}</strong></td></tr>
+  <tr><td style="padding:0 16px 0 0;color:#4b5563;">Code de vérification</td><td>{{ certificate.verification_code }}</td></tr>
+</table>
+<p style="margin:0;">Toute personne peut vérifier son authenticité avec ce code sur le site de l'académie : <a href="{{ verify_link }}" style="color:#0840b8;">vérifier l'attestation</a>. Le document reste aussi téléchargeable depuis votre espace.</p>
+{% include "emails/_button.html" with label="Ouvrir mon espace" %}
+{% include "emails/_contact.html" %}
+{% endblock %}

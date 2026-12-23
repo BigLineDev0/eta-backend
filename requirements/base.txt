@@ -1,0 +1,13 @@
+# Dépendances d'exécution — versions vérifiées sur PyPI le 2026-12-14
+# Django 5.2 = LTS (correctifs de sécurité jusqu'en avril 2028), Python 3.12
+Django==5.2.20
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-filter==26.2
+drf-spectacular==0.30.0
+django-cors-headers==4.9.0
+django-environ==0.14.0
+Pillow==13.0.0
+argon2-cffi==25.1.0
+# PDF des reçus et attestations (pur Python, sans bibliothèque système) — vérifié sur PyPI le 2026-12-17
+reportlab==5.1.3

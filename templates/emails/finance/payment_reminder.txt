@@ -1,0 +1,15 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+{% if overdue %}Sauf erreur de notre part, l'échéance « {{ installment.label }} » de votre formation « {{ course }} », prévue le {{ installment.due_date|date:"j F Y" }}, n'est pas encore réglée.{% else %}L'échéance « {{ installment.label }} » de votre formation « {{ course }} » arrive le {{ installment.due_date|date:"j F Y" }}.{% endif %}
+
+Reste à régler : {{ remaining }}
+Échéance : {{ installment.due_date|date:"j F Y" }}
+
+{% if overdue %}Merci de régulariser votre situation ou de contacter l'administration si vous rencontrez une difficulté. Si vous avez déjà payé, ne tenez pas compte de ce message.{% else %}Si vous avez déjà réglé cette échéance, ne tenez pas compte de ce message.{% endif %}
+
+Vos paiements : {{ link }}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}ELITE TECH ACADEMY{% endblock %}</title>
+  </head>
+  <body style="margin:0;padding:0;background-color:#f4f7fb;color:#1f2937;font-family:Inter,Arial,Helvetica,sans-serif;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f7fb;">
+      <tr>
+        <td align="center" style="padding:32px 16px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background-color:#ffffff;border:1px solid #e3e8ef;border-radius:8px;">
+            <tr>
+              <td style="padding:24px 32px;border-bottom:1px solid #e3e8ef;color:#003088;font-size:16px;font-weight:700;">ELITE TECH ACADEMY</td>
+            </tr>
+            <tr>
+              <td style="padding:28px 32px;font-size:15px;line-height:24px;">{% block content %}{% endblock %}</td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

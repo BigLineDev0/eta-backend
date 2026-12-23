@@ -1,0 +1,9 @@
+{% extends "emails/base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<p style="margin:0 0 16px;">Bonjour {{ user.first_name }},</p>
+<h1 style="margin:0 0 16px;color:#003088;font-size:18px;line-height:26px;">{{ title }}</h1>
+{% if body %}<p style="margin:0;white-space:pre-line;">{{ body }}</p>{% endif %}
+{% if link %}{% include "emails/_button.html" with label="Voir dans la plateforme" %}{% endif %}
+<p style="margin:16px 0 0;color:#4b5563;font-size:13px;line-height:20px;">Vous recevez ce message parce que l'académie envoie aussi ce type de notification par e-mail. Il reste consultable dans vos notifications.</p>
+{% endblock %}

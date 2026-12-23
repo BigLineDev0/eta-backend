@@ -1,0 +1,13 @@
+{% extends "emails/base.html" %}
+{% block title %}Préinscription reçue{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Nous avons bien reçu votre préinscription</h1>
+<p style="margin:0 0 16px;">Bonjour {{ lead.first_name }},</p>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;font-size:15px;line-height:24px;">
+  <tr><td style="padding:0 16px 0 0;color:#4b5563;">Numéro de demande</td><td><strong>{{ lead.reference }}</strong></td></tr>
+  <tr><td style="padding:0 16px 0 0;color:#4b5563;">Formation</td><td>{{ lead.course.title }}</td></tr>
+  {% if lead.preferred_session %}<tr><td style="padding:0 16px 0 0;color:#4b5563;">Session souhaitée</td><td>{{ lead.preferred_session.label }}, à partir du {{ lead.preferred_session.start_date|date:"j F Y" }}</td></tr>{% endif %}
+</table>
+<p style="margin:0;">Cette préinscription n'est pas encore une admission. L'équipe des admissions étudie votre demande et vous recontacte par téléphone ou par e-mail pour la suite.</p>
+{% include "emails/_contact.html" %}
+{% endblock %}

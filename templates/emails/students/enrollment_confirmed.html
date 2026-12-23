@@ -1,0 +1,14 @@
+{% extends "emails/base.html" %}
+{% block title %}Inscription confirmée{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Votre inscription est confirmée</h1>
+<p style="margin:0 0 16px;">Bonjour {{ user.first_name }},</p>
+<p style="margin:0 0 16px;">Votre inscription à <strong>{{ session.course.title }}</strong> est confirmée.</p>
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 16px;font-size:15px;line-height:24px;">
+  <tr><td style="padding:0 16px 0 0;color:#4b5563;">Session</td><td>{{ session.label }}, début le {{ session.start_date|date:"j F Y" }}</td></tr>
+</table>
+{% if installments %}<p style="margin:0;">Votre échéancier ({{ installments }} échéance{{ installments|pluralize }}) est disponible dans votre espace, rubrique « Paiements ».</p>{% endif %}
+{% if not activated %}<p style="margin:16px 0 0;">Activez d'abord votre compte avec le lien reçu par e-mail.</p>{% endif %}
+{% include "emails/_button.html" with label="Ouvrir mon espace" %}
+{% include "emails/_contact.html" %}
+{% endblock %}

@@ -1,0 +1,16 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Nous avons bien enregistré votre paiement pour « {{ course }} ». Votre reçu n° {{ receipt.number }} est joint à ce message (PDF).
+
+Montant : {{ amount }}
+Reçu le : {{ payment.paid_on|date:"j F Y" }}
+Moyen : {{ payment.method.label }}
+{% for line in allocations %}Réglé : {{ line.label }} : {{ line.amount }}
+{% endfor %}
+Votre échéancier à jour est disponible dans votre espace, rubrique « Paiements » :
+{{ link }}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

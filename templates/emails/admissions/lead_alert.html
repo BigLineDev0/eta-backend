@@ -1,0 +1,7 @@
+{% extends "emails/base.html" %}
+{% block title %}Nouvelle préinscription{% endblock %}
+{% block content %}
+<h1 style="margin:0 0 16px;color:#003088;font-size:20px;line-height:28px;">Nouvelle préinscription</h1>
+<p style="margin:0;">Demande <strong>{{ lead.reference }}</strong> de {{ lead.first_name }} {{ lead.last_name }}, pour « {{ lead.course.title }} ».</p>
+{% include "emails/_button.html" with label="Ouvrir la demande" %}
+{% endblock %}

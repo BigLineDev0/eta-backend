@@ -1,0 +1,11 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Votre inscription à « {{ session.course.title }} » ({{ session.label }}, début le {{ session.start_date|date:"j F Y" }}) est enregistrée.
+
+L'équipe vous contactera pour la confirmer. Elle apparaît déjà dans votre espace :
+{{ link }}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

@@ -1,0 +1,14 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Votre inscription à « {{ session.course.title }} » est confirmée.
+
+Session : {{ session.label }}, début le {{ session.start_date|date:"j F Y" }}{% if installments %}
+Votre échéancier ({{ installments }} échéance{{ installments|pluralize }}) est disponible dans votre espace, rubrique « Paiements ».{% endif %}
+
+{% if activated %}Votre espace apprenant :{% else %}Activez votre compte avec le lien reçu par e-mail, puis retrouvez votre espace :{% endif %}
+{{ link }}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}

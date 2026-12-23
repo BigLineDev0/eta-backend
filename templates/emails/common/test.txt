@@ -1,0 +1,6 @@
+{% autoescape off %}Bonjour {{ user.first_name }},
+
+Ce message confirme que la plateforme ELITE TECH ACADEMY peut envoyer des e-mails.
+
+ELITE TECH ACADEMY
+{% endautoescape %}

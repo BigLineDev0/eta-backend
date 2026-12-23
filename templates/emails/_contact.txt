@@ -1,0 +1,1 @@
+{% if contact.phones or contact.email %}Pour toute question : {% for phone in contact.phones %}{{ phone }}{% if not forloop.last %} ou {% endif %}{% endfor %}{% if contact.phones and contact.email %} · {% endif %}{{ contact.email }}{% if contact.hours %} ({{ contact.hours }}){% endif %}{% endif %}

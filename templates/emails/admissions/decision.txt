@@ -1,0 +1,14 @@
+{% autoescape off %}Bonjour {{ lead.first_name }},
+
+{% if decision == "accepted" %}Bonne nouvelle : votre demande {{ lead.reference }} pour « {{ lead.course.title }} » est acceptée.
+
+L'équipe vous contacte pour finaliser votre inscription. Votre place n'est réservée qu'une fois l'inscription confirmée par l'académie.{% elif decision == "waiting" %}Votre demande {{ lead.reference }} pour « {{ lead.course.title }} » est placée en liste d'attente.
+
+Nous vous recontacterons dès qu'une place se libère ou qu'une nouvelle session ouvre.{% else %}Nous avons étudié votre demande {{ lead.reference }} pour « {{ lead.course.title }} ». Nous ne pouvons pas y donner suite pour le moment.
+
+L'équipe reste disponible pour vous orienter vers une autre formation ou une prochaine session.{% endif %}
+
+{% include "emails/_contact.txt" %}
+
+ELITE TECH ACADEMY
+{% endautoescape %}
